@@ -1,0 +1,1 @@
+DATABASE_URL = "postgresql+psycopg2://postgres:kiit123@localhost:5432/test_db1"
